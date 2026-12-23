@@ -1,0 +1,169 @@
+# 4|0|영어|1|생활 낱말
+'kitchen'의 뜻은 무엇인가요?|부엌|침실|욕실|마당|요리를 하는 곳이에요.|kitchen은 부엌이에요. bedroom은 침실, bathroom은 욕실이에요.
+'어제'가 아니라 '오늘'을 뜻하는 낱말은 무엇인가요?|today|yesterday|tomorrow|tonight|지금 이 날을 말해요.|today는 오늘, yesterday는 어제, tomorrow는 내일이에요.
+'nurse'의 뜻은 무엇인가요?|간호사|요리사|경찰관|농부|병원에서 만날 수 있어요.|nurse는 간호사예요.
+'12'를 뜻하는 낱말은 무엇인가요?|twelve|twenty|two|eleven|11 다음 수예요.|twelve는 12, twenty는 20이에요.
+'hungry'의 뜻은 무엇인가요?|배고픈|목마른|졸린|화난|밥을 먹고 싶을 때의 느낌이에요.|hungry는 배고픈, thirsty는 목마른이에요.
+'lunch'는 언제 먹는 밥인가요?|점심|아침|저녁|밤늦게|학교 급식을 떠올려 보세요.|breakfast는 아침, lunch는 점심, dinner는 저녁 식사예요.
+'시계'를 뜻하는 낱말은 무엇인가요?|clock|clothes|cloud|class|시각을 알려 주는 물건이에요.|clock은 시계, cloud는 구름이에요.
+'wash'의 뜻은 무엇인가요?|씻다|자르다|열다|던지다|손이 더러울 때 하는 일이에요.|wash your hands는 '손을 씻어라'예요.
+'big'의 반대말은 무엇인가요?|small|tall|long|fast|크기를 나타내는 말이에요.|big은 큰, small은 작은이에요.
+'수요일'을 뜻하는 낱말은 무엇인가요?|Wednesday|Monday|Friday|Sunday|화요일과 목요일 사이예요.|Wednesday는 수요일이에요.
+'shoes'는 어디에 신거나 쓰는 것인가요?|발|머리|손|목|집을 나설 때 신어요.|shoes는 신발이므로 발에 신어요.
+'afternoon'은 하루 중 언제인가요?|오후|새벽|오전|한밤중|after는 '~ 뒤에', noon은 '정오'예요.|afternoon은 정오가 지난 뒤인 오후예요.
+# 4|0|영어|2|묻고 답하기
+"What time is it?"에 알맞은 대답은 무엇인가요?|It's three o'clock.|It's Monday.|It's a watch.|It's cold.|time은 시각을 뜻해요.|몇 시인지 물었으므로 "세 시야."라고 답해요.
+"How much is it?"은 무엇을 묻는 말인가요?|값|개수|시각|크기|가게에서 자주 써요.|How much is it?은 "얼마예요?"라는 뜻이에요.
+"What are you doing?"에 알맞은 대답은 무엇인가요?|I'm reading a book.|I'm ten years old.|I'm a student.|I'm from Korea.|지금 하고 있는 일을 물었어요.|"뭐 하고 있니?"라고 물었으므로 "책을 읽고 있어."라고 답해요.
+"Where is my bag?"에 알맞은 대답은 무엇인가요?|It's on the chair.|It's blue.|It's a bag.|It's Tuesday.|Where는 '어디에'예요.|가방이 어디 있는지 물었으므로 "의자 위에 있어."라고 답해요.
+"Let's play soccer."를 받아들이는 대답은 무엇인가요?|Sounds good.|Sorry, I can't.|No, thanks.|I'm sorry.|좋다고 말하는 대답을 찾아요.|Sounds good은 "좋은 생각이야."라는 뜻이에요.
+"Is this your pencil?"에 '내 것이 아니다'라고 답하는 말은 무엇인가요?|No, it isn't.|Yes, it is.|Yes, I am.|No, I can't.|this로 물으면 it으로 답해요.|Is this ~?에는 Yes, it is. 또는 No, it isn't.로 답해요.
+"Don't run."은 무슨 뜻인가요?|뛰지 마세요|빨리 뛰세요|천천히 걸으세요|멈추지 마세요|Don't는 '~하지 마'예요.|Don't run은 뛰지 말라는 뜻이에요.
+"Can I come in?"은 언제 하는 말인가요?|들어가도 되는지 물을 때|길을 물을 때|값을 물을 때|이름을 물을 때|come in은 '들어오다'예요.|"들어가도 될까요?"라고 허락을 구하는 말이에요.
+"I'm sorry."를 들었을 때 알맞은 대답은 무엇인가요?|That's okay.|You're welcome.|Good night.|Nice to meet you.|상대가 사과했어요.|That's okay는 "괜찮아."라는 뜻이에요.
+"What day is it?"에 알맞은 대답은 무엇인가요?|It's Friday.|It's June.|It's sunny.|It's six.|day는 요일이에요.|요일을 물었으므로 "금요일이야."라고 답해요.
+"Who is she?"에 알맞은 대답은 무엇인가요?|She's my sister.|She's in the room.|She's running.|She's fine.|Who는 '누구'예요.|누구인지 물었으므로 "나의 여자 형제야."라고 답해요.
+"Do you want some juice?"에 알맞은 대답은 무엇인가요?|Yes, please.|Yes, I am.|It's juice.|I can swim.|무언가를 권하는 말이에요.|권하는 말에는 Yes, please. 또는 No, thanks.로 답해요.
+# 4|0|영어|3|문장 만들기
+"She ( ) my friend." 빈칸에 알맞은 말은 무엇인가요?|is|am|are|be|she와 짝이 되는 말이에요.|I는 am, you는 are, she와 he는 is와 함께 써요.
+"They ( ) students." 빈칸에 알맞은 말은 무엇인가요?|are|is|am|be|they는 여러 명이에요.|they에는 are를 써요.
+"I am ( ) TV." 빈칸에 알맞은 말은 무엇인가요?|watching|watch|watches|watched|am과 함께 '~하고 있다'를 나타내요.|am 뒤에 -ing를 붙여 '보고 있다'를 나타내요.
+"I have two ( )." 빈칸에 알맞은 말은 무엇인가요?|books|book|a book|bookes|두 권이에요.|둘 이상이면 낱말 끝에 s를 붙여요.
+"The cat is ( ) the table." '탁자 아래에'가 되려면 빈칸에 알맞은 말은 무엇인가요?|under|on|in|to|on의 반대쪽 위치예요.|under는 '~ 아래에', on은 '~ 위에'예요.
+"( ) open the window." '창문을 열지 마세요'가 되려면 빈칸에 알맞은 말은 무엇인가요?|Don't|Doesn't|Not|Isn't|하지 말라고 할 때 문장 맨 앞에 써요.|'~하지 마세요'는 Don't로 시작해요.
+"It's an ( )." 빈칸에 알맞은 말은 무엇인가요?|orange|banana|pencil|dog|an은 a, e, i, o, u 소리로 시작하는 낱말 앞에 써요.|orange는 모음 소리로 시작하므로 an을 써요.
+"( ) is my father." '그는'이 되려면 빈칸에 알맞은 말은 무엇인가요?|He|She|They|It|남자 한 사람을 가리켜요.|He는 그, She는 그녀예요.
+"Is he a doctor?"의 뜻은 무엇인가요?|그는 의사인가요?|그는 의사예요.|그녀는 의사인가요?|그는 의사가 아니에요.|Is가 문장 맨 앞에 있어요.|Is로 시작하면 묻는 문장이 돼요.
+영어 문장을 바르게 쓴 것은 무엇인가요?|I like apples.|i like apples.|I like apples|I Like apples.|문장의 첫 글자와 끝을 살펴보세요.|문장은 대문자로 시작하고, 끝에 마침표를 찍어요.
+"나는 수영할 수 있어."를 바르게 나타낸 것은 무엇인가요?|I can swim.|I can swimming.|I swim can.|Can I swim.|can 바로 뒤에 동작을 나타내는 말이 와요.|can 뒤에는 swim을 그대로 써요.
+"This is ( ) bag." '나의'가 되려면 빈칸에 알맞은 말은 무엇인가요?|my|I|me|you|가방이 누구 것인지 나타내요.|my는 '나의'라는 뜻이에요.
+# 4|0|영어|4|짧은 글 읽기
+다음 글에서 Tom이 좋아하는 동물은 무엇인가요?\n\n"I'm Tom. I like dogs. I don't like cats."|개|고양이|새|토끼|don't like는 '좋아하지 않는다'예요.|I like dogs는 "나는 개를 좋아해."라는 뜻이에요.
+다음 글에서 지금은 몇 시인가요?\n\n"It's seven o'clock. It's time for breakfast."|7시|8시|6시|12시|o'clock 앞의 수를 보세요.|seven은 7이므로 7시예요.
+다음 글에서 공은 어디에 있나요?\n\n"Where is my ball? It's not on the bed. It's in the box."|상자 안|침대 위|책상 아래|의자 옆|It's not은 '~이 아니다'예요.|in the box는 '상자 안에'예요.
+다음 글에서 Mina의 어머니는 무엇을 하고 있나요?\n\n"My dad is cooking. My mom is singing. I'm dancing."|노래하기|요리하기|춤추기|잠자기|mom이 있는 문장을 찾아보세요.|My mom is singing이므로 노래를 하고 있어요.
+다음 글에서 모자의 값은 얼마인가요?\n\n"This cap is five dollars. The bag is ten dollars."|5달러|10달러|15달러|50달러|cap이 있는 문장을 찾아보세요.|cap은 모자이고 five dollars는 5달러예요.
+다음 글에서 오늘의 날씨는 어떤가요?\n\n"Don't go out today. It's raining. Take your umbrella tomorrow, too."|비가 온다|맑다|눈이 온다|덥다|rain은 비예요.|It's raining은 "비가 오고 있어."라는 뜻이에요.
+다음 글에서 두 사람은 무엇을 하기로 했나요?\n\nA: "Let's play badminton."\nB: "Okay. Let's go."|배드민턴 치기|축구하기|책 읽기|집에 가기|Let's는 '~하자'예요.|배드민턴을 치자고 했고 좋다고 답했어요.
+다음 글에서 Jane은 몇 살인가요?\n\n"I'm Jane. I'm ten years old. My brother is seven."|10살|7살|17살|3살|years old 앞의 수를 보세요.|I'm ten years old이므로 10살이에요. 남자 형제가 7살이에요.
+다음 글에서 책은 누구의 것인가요?\n\nA: "Is this your book?"\nB: "No, it isn't. It's Mike's book."|Mike|A|B|선생님|이름 뒤의 's는 '~의'라는 뜻이에요.|It's Mike's book은 "Mike의 책이야."라는 뜻이에요.
+다음 안내에서 하면 안 되는 일은 무엇인가요?\n\n"Be quiet. Don't eat in the library."|음식 먹기|조용히 하기|책 읽기|자리에 앉기|Don't 뒤의 말을 보세요.|Don't eat은 먹지 말라는 뜻이에요.
+다음 글에서 Ben이 할 수 없는 것은 무엇인가요?\n\n"I'm Ben. I can skate. I can swim. But I can't ski."|스키|스케이트|수영|달리기|can't는 '~할 수 없다'예요.|I can't ski이므로 스키를 탈 수 없어요.
+다음 글에서 오늘은 무슨 요일인가요?\n\n"It's Saturday today. I play soccer with my dad on Saturdays."|토요일|일요일|월요일|금요일|today가 있는 문장을 찾아보세요.|Saturday는 토요일이에요.
+# 6|0|영어|1|생활 낱말
+'museum'의 뜻은 무엇인가요?|박물관|도서관|우체국|극장|옛날 물건을 볼 수 있어요.|museum은 박물관이에요.
+'headache'의 뜻은 무엇인가요?|두통|치통|감기|열|head와 ache를 나누어 생각해 보세요.|head는 머리, ache는 아픔이므로 두통이에요.
+'scientist'의 뜻은 무엇인가요?|과학자|예술가|음악가|운동선수|science는 과학이에요.|scientist는 과학을 연구하는 사람이에요.
+'expensive'의 반대말은 무엇인가요?|cheap|large|heavy|clean|값과 관련된 낱말이에요.|expensive는 비싼, cheap은 값이 싼이에요.
+'August'는 몇 월인가요?|8월|4월|10월|7월|여름 방학이 있는 달이에요.|April은 4월, July는 7월, August는 8월, October는 10월이에요.
+'between'의 뜻은 무엇인가요?|~ 사이에|~ 뒤에|~ 앞에|~ 위에|두 건물의 가운데를 떠올려 보세요.|between A and B는 'A와 B 사이에'예요.
+'세 번째'를 뜻하는 낱말은 무엇인가요?|third|three|thirty|thirteen|first, second 다음이에요.|third는 세 번째, thirty는 30이에요.
+'borrow'의 뜻은 무엇인가요?|빌리다|사다|버리다|만들다|도서관에서 책을 이렇게 해요.|borrow a book은 '책을 빌리다'예요.
+'stronger'의 뜻은 무엇인가요?|더 강한|가장 강한|강하지 않은|강하게|낱말 끝의 -er를 보세요.|strong에 -er를 붙이면 '더 강한'이 돼요.
+'recycle'의 뜻은 무엇인가요?|재활용하다|청소하다|수리하다|기억하다|종이와 병을 나누어 버리는 일이에요.|recycle은 다시 쓸 수 있게 재활용하는 것이에요.
+'vegetable'에 들어가는 것은 무엇인가요?|carrot|grape|bread|milk|밭에서 자라는 채소를 찾아요.|vegetable은 채소이고 carrot은 당근이에요.
+'always'의 뜻은 무엇인가요?|항상|가끔|거의 ~ 않다|절대 ~ 않다|빠짐없이 매번 하는 것을 나타내요.|always는 항상, sometimes는 가끔, never는 절대 ~ 않다예요.
+# 6|0|영어|2|묻고 답하기
+"What's wrong?"에 알맞은 대답은 무엇인가요?|I have a cold.|I'm twelve.|It's mine.|I like it.|어디가 아프거나 무슨 일이 있는지 물었어요.|"무슨 일이야?"라고 물었으므로 "감기에 걸렸어."라고 답해요.
+"What grade are you in?"에 알맞은 대답은 무엇인가요?|I'm in the sixth grade.|I'm in the kitchen.|I'm twelve years old.|I'm great.|grade는 학년이에요.|몇 학년인지 물었으므로 "6학년이야."라고 답해요.
+"How often do you exercise?"는 무엇을 묻는 말인가요?|운동을 얼마나 자주 하는지|운동을 어디서 하는지|운동을 왜 하는지|어떤 운동을 하는지|often은 '자주'예요.|How often은 횟수를 묻는 말이에요.
+"What are you going to do this weekend?"에 알맞은 대답은 무엇인가요?|I'm going to visit my grandma.|I visited my grandma.|I'm in the park.|It was fun.|앞으로 할 일을 물었어요.|be going to는 앞으로의 계획을 말할 때 써요.
+"Why are you happy?"에 알맞은 대답은 무엇인가요?|Because I got a present.|At the party.|Yes, I am.|Tomorrow morning.|Why는 까닭을 묻는 말이에요.|까닭은 Because로 답해요.
+"What does he look like?"에 알맞은 대답은 무엇인가요?|He's tall and has short hair.|He likes music.|He's at home.|He's a teacher.|생김새를 묻는 말이에요.|look like는 '~처럼 보이다'로, 생김새를 물을 때 써요.
+"May I speak to Amy?"는 언제 하는 말인가요?|전화할 때|물건을 살 때|길을 물을 때|음식을 주문할 때|speak to는 '~와 이야기하다'예요.|전화에서 "Amy와 통화할 수 있을까요?"라고 묻는 말이에요.
+"Would you like to come to my party?"에 거절하는 대답은 무엇인가요?|I'm sorry, but I can't.|Sure, I'd love to.|Of course.|That sounds great.|갈 수 없다고 말하는 대답을 찾아요.|거절할 때는 I'm sorry, but I can't.라고 말해요.
+"I think we should save water."에 동의하는 대답은 무엇인가요?|I agree.|I don't think so.|No, we shouldn't.|I'm not sure.|생각이 같다고 말해요.|I agree는 "나도 그렇게 생각해."라는 뜻이에요.
+"Who is taller, Tom or Jack?"에 알맞은 대답은 무엇인가요?|Tom is taller than Jack.|Tom is a boy.|Tom and Jack are friends.|Tom has a ball.|두 사람의 키를 비교하는 말이에요.|than은 '~보다'이므로 "Tom이 Jack보다 키가 커."예요.
+"When did you go there?"에 알맞은 대답은 무엇인가요?|I went there last Sunday.|I will go there.|I go by bus.|I like the place.|did로 지난 일을 물었어요.|지난 때를 물었으므로 went와 last Sunday로 답해요.
+"What would you like to eat?"에 알맞은 대답은 무엇인가요?|I'd like a sandwich.|I ate a sandwich.|I like cooking.|I'm full of energy.|식당에서 주문을 받을 때 하는 말이에요.|I'd like ~는 "~를 먹고 싶어요."라는 뜻이에요.
+# 6|0|영어|3|문장 만들기
+"This box is ( ) than that one." 빈칸에 알맞은 말은 무엇인가요?|heavier|heavy|heaviest|heavily|than과 함께 비교하는 말이에요.|heavy는 y를 i로 바꾸고 -er를 붙여 heavier가 돼요.
+"I ( ) to the zoo yesterday." 빈칸에 알맞은 말은 무엇인가요?|went|go|goes|going|yesterday는 어제예요.|go의 과거형은 went예요.
+"She is going to ( ) a cake." 빈칸에 알맞은 말은 무엇인가요?|make|makes|made|making|be going to 뒤에는 동사의 원래 모양을 써요.|be going to 뒤에는 make를 그대로 써요.
+"You ( ) wash your hands before lunch." '씻어야 한다'가 되려면 빈칸에 알맞은 말은 무엇인가요?|should|can't|did|are|해야 할 일을 권할 때 써요.|should는 '~해야 한다'예요.
+"He ( ) up at seven every day." 빈칸에 알맞은 말은 무엇인가요?|gets|get|getting|to get|he와 짝이 되는 모양을 찾아요.|he, she가 매일 하는 일에는 동사 끝에 s를 붙여요.
+"I was tired, ( ) I went to bed early." 빈칸에 알맞은 말은 무엇인가요?|so|but|or|because|피곤한 것이 까닭이고 뒤가 결과예요.|so는 '그래서'예요.
+"( ) you help me, please?" 빈칸에 알맞은 말은 무엇인가요?|Can|Are|Is|Did|도와 달라고 부탁하는 말이에요.|Can you help me?는 "나를 도와줄 수 있니?"예요.
+"We had a lot of ( )." '아주 재미있었다'가 되려면 빈칸에 알맞은 말은 무엇인가요?|fun|funny|run|sun|have fun은 '즐거운 시간을 보내다'예요.|have a lot of fun은 '아주 재미있게 보내다'예요.
+'buy'의 과거형은 무엇인가요?|bought|buyed|buys|brought|규칙대로 -ed를 붙이지 않는 낱말이에요.|buy의 과거형은 bought예요. brought는 bring의 과거형이에요.
+"나는 무언가를 마시고 싶어."를 바르게 나타낸 것은 무엇인가요?|I want to drink something.|I want drink something.|I want drinking something.|I wants to drink something.|want to 뒤에 하고 싶은 일을 써요.|want to 뒤에 동사의 원래 모양을 써요.
+"They ( ) playing baseball now." 빈칸에 알맞은 말은 무엇인가요?|are|is|do|was|now는 지금이고 they는 여러 명이에요.|지금 하고 있는 일은 are playing으로 나타내요.
+"There ( ) some milk in the glass." 빈칸에 알맞은 말은 무엇인가요?|is|are|am|be|milk는 한 개, 두 개로 세지 않아요.|셀 수 없는 milk에는 is를 써요.
+# 6|0|영어|4|글 읽기
+다음 글에서 Yuna가 다음 주에 할 일은 무엇인가요?\n\n"Last week I went camping. Next week I'm going to take a swimming class."|수영 수업 듣기|캠핑하기|등산하기|여행 가기|Next week이 있는 문장을 찾아보세요.|캠핑은 지난주에 한 일이고, 다음 주에는 수영 수업을 들어요.
+다음 글에서 글쓴이가 도서관에 간 까닭은 무엇인가요?\n\n"I went to the library after school. I needed a book about whales for my homework."|숙제에 필요한 책을 찾으려고|친구를 만나려고|고래를 보려고|낮잠을 자려고|needed는 '필요했다'예요.|숙제에 쓸 고래 책이 필요해서 갔어요.
+다음 글에서 가장 빠른 동물은 무엇인가요?\n\n"The horse is faster than the dog. The cheetah is faster than the horse."|치타|말|개|모두 같다|faster than은 '~보다 빠르다'예요.|치타는 말보다, 말은 개보다 빠르므로 치타가 가장 빨라요.
+다음 글에서 약은 하루에 몇 번 먹어야 하나요?\n\n"You have a cold. Take this medicine three times a day and get some rest."|세 번|한 번|두 번|네 번|times는 횟수를 나타내요.|three times a day는 하루에 세 번이에요.
+다음 글에서 글쓴이의 주장은 무엇인가요?\n\n"We use too many plastic bags. Let's bring our own bags to the store. It's good for the Earth."|장바구니를 가져가자|가게에 가지 말자|비닐봉지를 더 쓰자|가방을 새로 사자|Let's 뒤의 말을 보세요.|bring our own bags는 '우리의 가방을 가져가다'예요.
+다음 글에서 우체국은 어디에 있나요?\n\n"Go straight and turn left at the corner. The post office is between the bank and the bakery."|은행과 빵집 사이|은행 뒤|빵집 앞|학교 옆|between의 뜻을 생각해 보세요.|between the bank and the bakery는 은행과 빵집 사이예요.
+다음 글에서 David가 되고 싶은 것은 무엇인가요?\n\n"I'm David. My dad is a pilot, but I want to be a writer. I write a story every night."|작가|조종사|가수|기자|want to be 뒤의 말을 보세요.|writer는 작가예요. 조종사는 아버지의 직업이에요.
+다음 글에서 생일 파티는 언제 열리나요?\n\n"Please come to my birthday party! It's on May 5th at 2 p.m. at my house."|5월 5일 오후 2시|5월 2일 오후 5시|3월 5일 오전 2시|5월 5일 오전 2시|May와 p.m.의 뜻을 살펴보세요.|May 5th는 5월 5일, 2 p.m.은 오후 2시예요.
+다음 글에서 Sam의 기분은 어떠했을까요?\n\n"Sam lost his dog in the park. He looked for the dog for two hours, but he couldn't find it."|슬프고 걱정되었다|신나고 즐거웠다|지루했다|자랑스러웠다|개를 찾지 못했을 때의 마음을 떠올려 보세요.|개를 잃어버리고 찾지 못했으므로 슬프고 걱정되었을 거예요.
+다음 글에서 지난 주말에 하지 않은 일은 무엇인가요?\n\n"Last weekend I cleaned my room and watched a movie. I didn't play games."|게임하기|방 청소하기|영화 보기|방 청소와 영화 보기|didn't가 있는 문장을 찾아보세요.|didn't play games는 게임을 하지 않았다는 뜻이에요.
+다음 글에서 글쓴이는 일주일에 며칠 운동하나요?\n\n"I want to be healthy. I jog on Monday, Wednesday, and Friday. On other days, I rest."|3일|2일|4일|7일|나온 요일을 세어 보세요.|월요일, 수요일, 금요일에 달리므로 3일이에요.
+다음 글의 제목으로 알맞은 것은 무엇인가요?\n\n"My favorite season is winter. I can ski and make a snowman. Hot chocolate tastes great in winter, too."|내가 겨울을 좋아하는 까닭|스키 타는 방법|초콜릿 만드는 방법|사계절의 날씨|글 전체가 무엇을 이야기하는지 살펴보세요.|겨울에 할 수 있는 좋은 일들을 이야기하고 있어요.
+# 7|1|영어|1|be동사와 일반동사
+"My parents ( ) in the garden." 빈칸에 알맞은 말은 무엇인가요?|are|is|am|be|주어가 한 사람인지 여러 사람인지 보세요.|My parents는 복수이므로 are를 써요.
+"She ( ) to school by bus." 빈칸에 알맞은 말은 무엇인가요?|goes|go|going|to go|주어가 3인칭 단수예요.|3인칭 단수 현재에서 go는 goes가 돼요.
+"( ) your brother play the guitar?" 빈칸에 알맞은 말은 무엇인가요?|Does|Do|Is|Are|play가 원래 모양 그대로 있어요.|일반동사 의문문에서 주어가 3인칭 단수이면 Does를 써요.
+"They were not at home."을 줄여 쓴 것은 무엇인가요?|They weren't at home.|They wasn't at home.|They didn't at home.|They aren't at home.|were와 not을 합쳐요.|were not은 weren't로 줄여요.
+"He studies math."를 부정문으로 바르게 바꾼 것은 무엇인가요?|He doesn't study math.|He doesn't studies math.|He don't study math.|He isn't study math.|doesn't 뒤의 동사 모양을 살펴보세요.|doesn't 뒤에는 동사원형 study를 써요.
+"I ( ) at the station an hour ago." 빈칸에 알맞은 말은 무엇인가요?|was|am|were|is|ago는 '~ 전에'예요.|지난 일이고 주어가 I이므로 was를 써요.
+"Are Mina and Jun your classmates?"에 알맞은 대답은 무엇인가요?|Yes, they are.|Yes, we are.|Yes, she is.|Yes, they do.|Mina and Jun을 대신하는 말을 찾아요.|Mina and Jun은 they로 받고, Are로 물었으므로 are로 답해요.
+어법에 맞는 문장은 무엇인가요?|Jane has two cats.|Jane have two cats.|Jane is has two cats.|Jane haves two cats.|have의 3인칭 단수 모양을 떠올려 보세요.|have는 주어가 3인칭 단수이면 has가 돼요.
+"We ( ) our homework last night." 빈칸에 알맞은 말은 무엇인가요?|did|do|does|doing|last night은 지난밤이에요.|do의 과거형은 did예요.
+"Did you ( ) the movie?" 빈칸에 알맞은 말은 무엇인가요?|enjoy|enjoyed|enjoys|enjoying|Did가 이미 과거를 나타내요.|Did로 시작하는 의문문에서는 동사원형을 써요.
+'watch'의 3인칭 단수 현재형은 무엇인가요?|watches|watchs|watchies|watching|ch로 끝나는 동사예요.|ch로 끝나는 동사에는 -es를 붙여요.
+"The water in the cups ( ) cold." 빈칸에 알맞은 말은 무엇인가요?|is|are|am|be|주어의 중심이 되는 말은 cups가 아니에요.|주어의 중심은 셀 수 없는 water이므로 is를 써요.
+# 7|1|영어|2|시제와 조동사
+"I ( ) a letter now." 빈칸에 알맞은 말은 무엇인가요?|am writing|wrote|writes|was writing|now는 지금이에요.|지금 하고 있는 일은 현재진행형 am writing으로 써요.
+"She was cooking when I ( ) home." 빈칸에 알맞은 말은 무엇인가요?|came|come|comes|will come|요리하던 때는 지난 때예요.|지난 일을 나타내므로 과거형 came을 써요.
+"It ( ) rain tomorrow." 빈칸에 알맞은 말은 무엇인가요?|will|did|was|does|tomorrow는 내일이에요.|앞으로의 일은 will로 나타내요.
+"He can ( ) three languages." 빈칸에 알맞은 말은 무엇인가요?|speak|speaks|spoke|speaking|조동사 뒤의 동사 모양을 떠올려 보세요.|조동사 can 뒤에는 동사원형을 써요.
+"You must not touch it."의 뜻은 무엇인가요?|그것을 만지면 안 된다|그것을 만질 필요가 없다|그것을 만져도 된다|그것을 만질 수 없었다|must not은 강한 금지예요.|must not은 '~하면 안 된다'예요.
+"You don't have to hurry."의 뜻은 무엇인가요?|서두를 필요가 없다|서두르면 안 된다|서둘러야 한다|서두를 수 없다|must not과 뜻이 달라요.|don't have to는 '~할 필요가 없다'예요.
+"May I use your phone?"에서 May의 쓰임은 무엇인가요?|허락을 구함|능력을 나타냄|의무를 나타냄|지난 일을 나타냄|상대에게 써도 되는지 묻고 있어요.|May I ~?는 "~해도 될까요?"라는 뜻이에요.
+'read'의 과거형은 무엇인가요?|read|readed|reads|red|쓰는 모양은 같고 소리만 달라요.|read의 과거형은 철자가 같은 read이고 '레드'처럼 읽어요.
+"They are going to leave soon."과 뜻이 가장 비슷한 것은 무엇인가요?|They will leave soon.|They left soon.|They leave every day.|They were leaving.|be going to는 앞으로의 일을 나타내요.|be going to는 will과 비슷하게 미래를 나타내요.
+"She has to finish it."과 뜻이 가장 비슷한 것은 무엇인가요?|She must finish it.|She may finish it.|She can finish it.|She will finish it.|have to는 해야 하는 일을 나타내요.|has to는 '~해야 한다'이므로 must와 비슷해요.
+어법에 맞는 문장은 무엇인가요? (시제)|We were playing chess at that time.|We was playing chess at that time.|We were play chess at that time.|We are played chess at that time.|주어 We와 과거진행형의 모양을 살펴보세요.|과거진행형은 was나 were에 -ing를 붙이고, We에는 were를 써요.
+"I'm not feeling well. - You ( ) see a doctor." 충고하는 말이 되려면 빈칸에 알맞은 말은 무엇인가요?|should|can't|didn't|were|권하거나 충고할 때 쓰는 조동사예요.|should는 '~하는 것이 좋다'라고 충고할 때 써요.
+# 7|1|영어|3|명사, 대명사, 전치사
+'child'의 복수형은 무엇인가요?|children|childs|childes|childrens|규칙대로 s를 붙이지 않아요.|child의 복수형은 children이에요.
+"I need ( ) water." 빈칸에 알맞은 말은 무엇인가요?|some|a|many|an|water는 셀 수 없는 명사예요.|셀 수 없는 명사에는 a나 many를 쓰지 않고 some을 써요.
+"This is not my umbrella. It's ( )." '그녀의 것'이 되려면 빈칸에 알맞은 말은 무엇인가요?|hers|her|she|herself|뒤에 명사가 없어요.|hers는 '그녀의 것'이에요. her 뒤에는 명사가 와야 해요.
+"Look at ( )." '그들을'이 되려면 빈칸에 알맞은 말은 무엇인가요?|them|they|their|theirs|전치사 뒤에는 목적격을 써요.|they의 목적격은 them이에요.
+"The class begins ( ) nine o'clock." 빈칸에 알맞은 말은 무엇인가요?|at|on|in|to|시각 앞에 쓰는 전치사예요.|시각 앞에는 at, 요일 앞에는 on, 달과 해 앞에는 in을 써요.
+"My birthday is ( ) October." 빈칸에 알맞은 말은 무엇인가요?|in|at|on|by|달 이름 앞에 쓰는 전치사예요.|달 앞에는 in을 써요.
+"How ( ) money do you have?" 빈칸에 알맞은 말은 무엇인가요?|much|many|long|often|money는 셀 수 없는 명사로 써요.|셀 수 없는 명사의 양은 How much로 물어요.
+"He cut ( ) with a knife." '그 자신'이 되려면 빈칸에 알맞은 말은 무엇인가요?|himself|him|his|hisself|주어와 목적어가 같은 사람이에요.|주어 He와 같은 사람을 가리킬 때는 himself를 써요.
+"There are ten ( ) in the box." 빈칸에 알맞은 말은 무엇인가요?|knives|knifes|knife|knifies|knife의 복수형을 떠올려 보세요.|fe로 끝나는 knife는 knives가 돼요.
+"The cafe is ( ) front of the bank." 빈칸에 알맞은 말은 무엇인가요?|in|on|at|to|세 낱말이 모여 '~ 앞에'가 돼요.|in front of는 '~ 앞에'예요.
+"I bought a hat. ( ) hat is red." 앞에서 말한 모자를 가리킬 때 빈칸에 알맞은 말은 무엇인가요?|The|A|An|Some|이미 말한 것을 다시 가리켜요.|앞에 나온 것을 다시 말할 때는 the를 써요.
+"I can't find my glasses. Where are ( )?" 빈칸에 알맞은 말은 무엇인가요?|they|it|them|its|glasses는 복수로 써요.|glasses는 복수이므로 they로 받아요.
+# 7|2|영어|4|문장의 종류와 연결
+"( ) a beautiful day it is!" 빈칸에 알맞은 말은 무엇인가요?|What|How|Very|Who|뒤에 'a + 형용사 + 명사'가 있어요.|명사가 있는 감탄문은 What으로 시작해요.
+"( ) fast he runs!" 빈칸에 알맞은 말은 무엇인가요?|How|What|Who|Very|뒤에 부사 fast만 있어요.|형용사나 부사를 강조하는 감탄문은 How로 시작해요.
+"You like pizza, ( )?" 빈칸에 알맞은 말은 무엇인가요?|don't you|do you|aren't you|didn't you|앞 문장이 긍정이고 일반동사 현재예요.|긍정문 뒤에는 부정의 부가의문문을 쓰므로 don't you예요.
+"She isn't busy, ( )?" 빈칸에 알맞은 말은 무엇인가요?|is she|isn't she|does she|was she|앞 문장이 부정이에요.|부정문 뒤에는 긍정의 부가의문문을 쓰므로 is she예요.
+"( ) careful!" '조심해'가 되려면 빈칸에 알맞은 말은 무엇인가요?|Be|Are|Is|Do|명령문은 동사원형으로 시작해요.|careful은 형용사이므로 be동사의 원형 Be를 써요.
+"I stayed home ( ) it was raining." 빈칸에 알맞은 말은 무엇인가요?|because|so|but|or|비가 온 것이 까닭이에요.|because 뒤에는 까닭이 와요.
+"( ) I was young, I lived in Busan." 빈칸에 알맞은 말은 무엇인가요?|When|Because of|But|So|'~할 때'라는 뜻이 필요해요.|When은 '~할 때'라는 뜻의 접속사예요.
+"I enjoy ( ) books." 빈칸에 알맞은 말은 무엇인가요?|reading|to read|read|reads|enjoy 뒤에는 -ing 모양이 와요.|enjoy는 동명사를 목적어로 써요.
+"We decided ( ) a new house." 빈칸에 알맞은 말은 무엇인가요?|to buy|buying|buy|bought|decide 뒤에는 to가 있는 모양이 와요.|decide는 to부정사를 목적어로 써요.
+"He gave ( )." '나에게 책 한 권을'이 되려면 빈칸에 알맞은 말은 무엇인가요?|me a book|a book me|to me a book|I a book|'~에게'가 먼저, '~을'이 나중이에요.|give는 '사람 + 물건'의 순서로 써요.
+"Seoul is ( ) than Daejeon." 빈칸에 알맞은 말은 무엇인가요?|bigger|big|biggest|more big|than이 있으므로 비교급이에요.|big은 g를 한 번 더 쓰고 -er를 붙여 bigger가 돼요.
+"This is the ( ) book in the library." '가장 재미있는'이 되려면 빈칸에 알맞은 말은 무엇인가요?|most interesting|more interesting|interestingest|very interesting|the와 함께 최상급을 써요.|긴 형용사의 최상급은 앞에 most를 붙여요.
+# 7|2|영어|5|글 읽고 이해하기
+다음 글에서 글쓴이가 동아리를 고른 까닭은 무엇인가요?\n\n"I joined the drama club this year. I was shy, and I wanted to speak in front of people with confidence."|자신 있게 말하고 싶어서|친구가 권해서|노래를 좋아해서|숙제가 없어서|wanted to 뒤의 말을 보세요.|수줍음이 많아서 사람들 앞에서 자신 있게 말하고 싶었어요.
+다음 글에서 'It'이 가리키는 것은 무엇인가요?\n\n"My uncle gave me an old camera. It still works well."|낡은 카메라|삼촌|사진|선물 상자|바로 앞 문장에서 물건을 찾아요.|It은 앞에 나온 an old camera를 가리켜요.
+다음 글의 주제로 알맞은 것은 무엇인가요?\n\n"Do you want to sleep better? Go to bed at the same time every day. Don't use your phone in bed."|잠을 잘 자는 방법|휴대 전화를 고르는 방법|일찍 일어나는 방법|침대를 고르는 방법|첫 문장의 물음을 살펴보세요.|잠을 더 잘 자기 위한 방법을 알려 주는 글이에요.
+다음 글에서 버스는 몇 시에 떠나나요?\n\n"The bus usually leaves at 9:30. But today it will leave 15 minutes late because of the snow."|9시 45분|9시 30분|9시 15분|10시|평소 시각에 늦어진 시간을 더해요.|9시 30분에서 15분 늦으므로 9시 45분이에요.
+다음 글의 내용과 같은 것은 무엇인가요?\n\n"Penguins are birds, but they can't fly. They are good swimmers and eat fish."|펭귄은 수영을 잘한다|펭귄은 날 수 있다|펭귄은 새가 아니다|펭귄은 풀을 먹는다|한 문장씩 견주어 보세요.|good swimmers는 '수영을 잘하는 동물'이에요.
+다음 글에서 이어질 말로 알맞은 것은 무엇인가요?\n\n"I studied hard for the test, but I made many mistakes. I was disappointed. However, my teacher smiled and said, ( )"|"Don't give up."|"You're late."|"I'm hungry."|"Nice to meet you."|실망한 학생에게 할 말을 떠올려 보세요.|선생님이 웃으며 "포기하지 마."라고 격려하는 것이 자연스러워요.
+다음 글에서 글쓴이가 하루에 쓰는 물의 양을 줄인 방법은 무엇인가요?\n\n"I started to save water. I take shorter showers and use a cup when I brush my teeth."|샤워를 짧게 하고 컵을 쓴다|샤워를 하지 않는다|물을 사서 마신다|이를 닦지 않는다|shorter showers의 뜻을 생각해 보세요.|샤워를 짧게 하고 이를 닦을 때 컵을 써요.
+다음 글을 쓴 목적은 무엇인가요?\n\n"Dear Ms. Kim, thank you for helping me with my science project. I learned a lot from you."|고마움을 전하려고|사과하려고|초대하려고|부탁하려고|thank you for의 뜻을 생각해 보세요.|과학 과제를 도와준 선생님께 고마움을 전하는 글이에요.
+다음 글에서 표의 값은 모두 얼마인가요?\n\n"Tickets are 8 dollars for adults and 5 dollars for children. We are two adults and one child."|21달러|13달러|18달러|26달러|어른이 두 명이에요.|8 + 8 + 5 = 21(달러)이에요.
+다음 글에서 일이 일어난 순서로 알맞은 것은 무엇인가요?\n\n"Before dinner, I walked my dog. After dinner, I washed the dishes and then read a book."|산책, 저녁, 설거지, 책 읽기|저녁, 산책, 설거지, 책 읽기|산책, 설거지, 저녁, 책 읽기|저녁, 설거지, 산책, 책 읽기|Before와 After를 살펴보세요.|저녁 전에 산책하고, 저녁을 먹은 뒤 설거지하고 책을 읽었어요.
+다음 글에서 글쓴이의 의견은 무엇인가요?\n\n"Some people say school uniforms are boring. But I think they are useful because we don't have to choose clothes every morning."|교복은 쓸모가 있다|교복은 지루하다|교복을 없애야 한다|옷을 매일 골라야 한다|I think 뒤의 말을 보세요.|글쓴이는 옷을 고르지 않아도 되어 교복이 쓸모 있다고 생각해요.
+다음 글에서 Lisa에 대한 설명으로 알맞지 않은 것은 무엇인가요?\n\n"Lisa is from Canada. She moved to Korea two years ago. She speaks Korean well and loves kimchi."|한국에서 태어났다|한국어를 잘한다|김치를 좋아한다|2년 전에 한국에 왔다|Lisa가 어디에서 왔는지 보세요.|Lisa는 캐나다에서 왔고 2년 전에 한국으로 옮겨 왔어요.
