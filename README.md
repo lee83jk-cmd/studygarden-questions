@@ -3,24 +3,39 @@
 공부꽃밭 프로그램이 켜질 때 `packs/packs.txt`를 읽고, 아직 받지 않은 번호의 묶음을 받습니다.
 문제는 모두 새로 만든 것입니다. **아이 이름, 학교, 학습 기록 같은 개인 정보는 이 저장소에 올리지 않습니다.**
 
-- `packs/packs.txt`: 한 줄에 `번호,종류,파일,SHA256` (종류는 `문제` 또는 `단어`)
+- `packs/packs.txt`: 한 줄에 `번호,종류,파일,SHA256` (종류는 `문제`, `그림문제`, `단어`. `그림문제`는 1.6.0에서 생긴 그림이 들어 있는 묶음이고, 예전 프로그램은 건너뜁니다)
 - `packs/pNNNN.csv`: 프로그램이 받는 문제
 - `src/NNNN.txt`, `src/NNNN.py`: 묶음의 원본
 - `base/`: 프로그램에 처음부터 들어 있는 문제 (중복 검사용)
 
 ## 매주 할 일
 
-1. 아래 차례표와 `src/`를 보고 이번 묶음의 과목과 학년을 정합니다. 60문제에서 150문제가 알맞습니다.
+1. 아래 차례표와 `src/`를 보고 이번 묶음의 과목과 학년을 정합니다. 60문제에서 150문제가 알맞습니다. 그 가운데 열에 두셋은 그림이 있는 문제로 만듭니다.
 2. 다음 번호로 `src/NNNN.txt`를 씁니다. 수학은 정답을 코드로 계산하도록 `src/NNNN.py`에 `rows()`를 만듭니다.
-   `rows()`는 `(학년, 학기, 과목, 단원순서, 단원, 문제, 정답, [오답 3개] 또는 [], 힌트, 풀이, 그림)`을 돌려줍니다. 오답이 비면 숫자를 적는 단답 문제입니다. 그림은 `''`로 둡니다.
+   `rows()`는 `(학년, 학기, 과목, 단원순서, 단원, 문제, 정답, [오답 3개] 또는 [], 힌트, 풀이, 그림)`을 돌려줍니다. 오답이 비면 숫자를 적는 단답 문제입니다. 그림은 아래 '그림' 표의 글자를 쓰거나 `''`로 둡니다.
 3. `python3 tools/build.py NNNN --show`로 만들고, 나온 문제를 하나씩 직접 풀어 정답이 하나뿐인지 확인합니다.
 4. 고칠 것이 있으면 올리기 전에 `packs/packs.txt`의 새 줄을 지우고 원본을 고친 뒤 다시 만듭니다.
 5. `src/`, `packs/`를 함께 커밋하고 main에 올립니다. 이미 올린 묶음은 고치거나 지우지 않습니다. 파일의 SHA256이 맞지 않으면 프로그램이 받지 않습니다.
 
-`src/NNNN.txt` 모양: 단원은 `# 학년|학기|과목|단원순서|단원`, 문제는 `문제|정답|오답1|오답2|오답3|힌트|풀이`. 줄바꿈은 `\n`으로 적습니다.
+`src/NNNN.txt` 모양: 단원은 `# 학년|학기|과목|단원순서|단원`, 문제는 `문제|정답|오답1|오답2|오답3|힌트|풀이` 또는 끝에 `|그림`을 더한 모양. 줄바꿈은 `\n`으로 적습니다.
 학년은 1에서 9까지이고 7, 8, 9가 중1, 중2, 중3입니다. 과목은 국어, 수학, 사회, 과학, 영어입니다. 같은 학년, 과목, 학기에서 새 단원은 쓰지 않은 단원순서를 씁니다.
 말투는 아이에게 하는 `~예요`체이고, 글을 읽는 문제는 물음을 먼저 쓰고 `\n\n` 뒤에 글을 둡니다.
 문제집, 시험지, 교과서의 글을 옮기지 않습니다. 사회처럼 바뀔 수 있는 사실은 확인한 뒤 씁니다.
+
+## 그림
+
+그림은 파일이 아니라 짧은 글자로 적고 프로그램이 직접 그립니다. 255자까지이고, 나누는 표는 `;` `,` `=`입니다. 문제에 "그림"이라고 쓰면 반드시 그림을 함께 넣습니다.
+
+- `pic:가=apple;나=bus` 또는 `pic:apple*7`. 물건: apple banana grape milk bread egg book pencil bag ball umbrella car bus bike ship plane fish dog bird chair table box cup clock sun cloud rain snow wind moon leaf house hat glasses flower tree bee snail cat train rocket balloon bear rabbit chick frog fox windmill mushroom rainbow mailbox bench snowman tent kite, 지도 기호: s산 s논 s병원 s학교
+- `where:cat,under,table` (in, on, under, next to / box, table)
+- `talk:0,말;6,말` (동물 번호: 0 곰, 1 토끼, 2 고양이, 3 병아리, 4 개구리, 5 여우), `sign:제목;줄;줄`, `mind:가운데;가지;가지;?` (가지 4개까지)
+- `chain:벼;메뚜기;?;뱀` (차례), `cycle:알;애벌레;?;어른벌레` (한살이)
+- `thermo:26`, `magnet:NS,SN`, `circuit:s2|p2|o1` 가운데 하나 (직렬, 병렬, 열린 스위치), `moon:1..7` (2 상현, 4 보름, 6 하현), `solar:4` (이름을 가릴 행성)
+- `layers:가;나;다`, `state:s` (s, l, g), `beam:2,3,2,?`, `plant:`, `filter:`, `candles:`, `orbit:`, `globe:`, `light:mirror` (mirror, water, shadow), `breeze:day` (day, night)
+- `map:학교,1,0;집,1,1` (왼쪽에서 0, 위에서 0, 위가 북쪽, 3칸씩), `contour:가,1;나,3`
+- 예전부터 있던 그림: `bar:mm;1월=20;4월=70`, `line:℃;1월=2;4월=13`, `band:가=40;나=60`, `table:머리,머리;값,값`, `clock:7:30`
+
+보기 글은 `src/base4.txt`에 모두 있습니다. 이 파일은 프로그램에 넣은 그림 문제(`base/questions4.csv`)의 원본입니다.
 
 ## 차례표
 

@@ -2,14 +2,17 @@
 """새 문제 묶음을 만들고 점검한다.
 
 사용: python3 tools/build.py 0002 [--show]
+      python3 tools/build.py base4 [--show]   (프로그램에 넣는 그림 문제: base/questions4.csv)
 src/0002.txt (글 문제) 또는 src/0002.py (계산 문제, rows()가 같은 모양의 튜플을 돌려줌)를 읽어
 packs/p0002.csv 를 쓰고 packs/packs.txt 에 한 줄을 더한다. 이미 올린 묶음은 바꾸지 않는다.
+NEW 그림이 하나라도 있으면 종류를 '그림문제'로 적는다. 예전 프로그램은 이 종류를 건너뛴다.
 """
 import csv, glob, hashlib, importlib.util, io, os, random, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEAD = ['학년', '학기', '과목', '단원순서', '단원', '유형', '문제', '보기1', '보기2', '보기3', '보기4', '정답', '힌트', '풀이', '그림', '출처']
 SUBJECTS = {'국어', '수학', '사회', '과학', '영어'}
+NEW = {'pic', 'where', 'talk', 'sign', 'mind', 'chain', 'cycle', 'thermo', 'magnet', 'circuit', 'moon', 'layers', 'state', 'beam', 'plant', 'solar', 'filter', 'light', 'orbit', 'candles', 'map', 'contour', 'globe', 'breeze'}   # 1.6.0에서 생긴 그림
 UNSAFE = set('−∥⁵⁶⁷⁸⁹①②③④')   # 프로그램 글꼴에 없는 글자
 
 
@@ -36,18 +39,22 @@ def from_text(path):
             assert len(head) == 5, (n, line)
         elif line:
             p = line.split('|')
-            assert len(p) == 7, ('칸이 7개여야 함', n, line)
-            yield (*head, p[0].replace('\\n', '\n'), p[1], p[2:5], p[5], p[6], '')
+            assert len(p) in (7, 8), ('칸이 7개나 8개여야 함', n, line)
+            yield (*head, p[0].replace('\\n', '\n'), p[1], p[2:5] if any(p[2:5]) else [], p[5], p[6], p[7] if len(p) == 8 else '')
 
 
 def main():
     no = sys.argv[1]
-    assert re.fullmatch(r'\d{4}', no)
+    base = no == 'base4'
+    assert base or re.fullmatch(r'\d{4}', no)
     out, listing = f'{ROOT}/packs/p{no}.csv', ROOT + '/packs/packs.txt'
     lines = open(listing, encoding='utf-8').read().splitlines() if os.path.exists(listing) else []
     used = [int(l.split(',')[0]) for l in lines if l and not l.startswith('#')]
-    assert int(no) not in used, '이미 올린 번호'
-    assert int(no) == max(used, default=0) + 1, '번호는 차례대로'
+    if base:
+        out = ROOT + '/base/questions4.csv'
+    else:
+        assert int(no) not in used, '이미 올린 번호'
+        assert int(no) == max(used, default=0) + 1, '번호는 차례대로'
     if os.path.exists(out):
         os.remove(out)
     seen, units = known()
@@ -59,7 +66,7 @@ def main():
         m = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(m)
         items = list(m.rows())
-    rnd, rows, spots, bad = random.Random(int(no)), [], [0] * 4, []
+    rnd, rows, spots, bad = random.Random(4000 if base else int(no)), [], [0] * 4, []
     for grade, term, subject, order, unit, q, answer, wrong, hint, explain, fig in items:
         answer = str(answer)
         opts, kind = [''] * 4, '단답'
@@ -89,8 +96,10 @@ def main():
     w.writerows(rows)
     data = buf.getvalue().encode('utf-8-sig')
     open(out, 'wb').write(data)
-    open(listing, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines + [f'{int(no)},문제,p{no}.csv,{hashlib.sha256(data).hexdigest()}']) + '\n')
-    print(f'{len(rows)}문제, 정답 자리 {spots}')
+    figs = [r[14] for r in rows if r[14]]
+    kind = '그림문제' if any(f.split(':')[0] in NEW for f in figs) else '문제'
+    if not base: open(listing, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines + [f'{int(no)},{kind},p{no}.csv,{hashlib.sha256(data).hexdigest()}']) + '\n')
+    print(f'{len(rows)}문제, 정답 자리 {spots}, 그림 {len(figs)}')
 
 
 main()
